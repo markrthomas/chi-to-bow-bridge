@@ -1,5 +1,14 @@
 # CHI to BoW Bridge (Starter)
 
+<!-- hardware-use-disclaimer -->
+> **Disclaimer: not for use in real hardware as is.** This repository is a design-verification
+> and research project. Its RTL, testbenches and models are based on Arm AMBA CHI and the OCP Bunch of Wires (BoW) specification. It must not be used
+> in a real hardware project (silicon, FPGA or any shipping product) unless that project meets the
+> requirements of those standards: obtaining the specifications under their terms, and any
+> membership, licensing, compliance or conformance testing and certification the standards
+> bodies require. Passing the tests here does not establish compliance with any standard. The
+> material is provided as is, without warranty of any kind.
+
 This repository contains a starter Verilog bridge that packetizes simplified CHI
 requests into BoW flits and reconstructs simplified CHI responses, plus a
 **Cocotb** testbench, design documentation, and **optional** integration testbenches:
